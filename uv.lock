@@ -250,6 +250,18 @@ wheels = [
 ]
 
 [[package]]
+name = "django-tripwire"
+version = "0.2.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "django" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/e1/f1/71154b465fcb81bb61a3ebb7cdc733d6f6a3fa628d0c37106453b20581a5/django_tripwire-0.2.0.tar.gz", hash = "sha256:310bf42fee8917f8a64ecd7a5d73f79f95ad7d3ee7d7ce7c782d21532fffda11", size = 11062, upload-time = "2026-12-11T16:16:02.654Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/3c/69/e2494fca34298fedcb1c6e8e540a2edb3ee6cdb69fa378fc1f72d2a7c764/django_tripwire-0.2.0-py3-none-any.whl", hash = "sha256:c95dfaa0c57d6c9af0247139ce2f1ebb5475d62e89b0aea0a8823e4ffd367105", size = 13596, upload-time = "2026-12-11T16:16:01.305Z" },
+]
+
+[[package]]
 name = "django-upgrade"
 version = "1.33.0"
 source = { registry = "https://pypi.org/simple" }
@@ -756,6 +768,7 @@ dependencies = [
     { name = "django-health-check" },
     { name = "django-model-info" },
     { name = "django-permissions-policy" },
+    { name = "django-tripwire" },
     { name = "djangorestframework" },
     { name = "djhtml" },
     { name = "gunicorn" },
@@ -790,6 +803,7 @@ requires-dist = [
     { name = "django-health-check", specifier = "<5.0" },
     { name = "django-model-info" },
     { name = "django-permissions-policy" },
+    { name = "django-tripwire", specifier = ">=0.2.0" },
     { name = "django-upgrade", marker = "extra == 'dev'", specifier = ">=1.31.1" },
     { name = "djangorestframework" },
     { name = "djhtml" },
