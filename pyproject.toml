@@ -16,6 +16,7 @@ dependencies = [
     "django-health-check<5.0",
     "django-model-info",
     "django-permissions-policy",
+    "django-tripwire>=0.2.0",
     "djangorestframework",
     "djhtml",
     "gunicorn",
