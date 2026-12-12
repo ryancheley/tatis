@@ -61,9 +61,8 @@
 
 # install all needed packages and upgrade them too
 @pip:
-    pip install -U pip
-    pip-compile --resolver=backtracking --quiet --upgrade --output-file requirements.txt
-    pip install -r requirements.txt
+    uv lock --upgrade
+    uv sync --extra dev
 
 # Docker commands
 @docker-build:
